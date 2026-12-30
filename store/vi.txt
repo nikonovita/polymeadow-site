@@ -33,4 +33,4 @@ Các bài học nói về cuộc sống hằng ngày ở Slovakia: công việc,
 
 Các câu được đọc bằng giọng tiếng Slovakia của điện thoại. Trên điện thoại có Gemini Nano, bạn có thể hỏi về bất kỳ từ hay câu nào, và câu hỏi không rời khỏi điện thoại.
 
-Không quảng cáo, không cần tài khoản. Tiến độ học được lưu trên điện thoại của bạn.
+Không quảng cáo. Tài khoản là tùy chọn: chỉ đăng nhập bằng Google nếu bạn muốn có cùng tiến độ học trên mọi thiết bị.

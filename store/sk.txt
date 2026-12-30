@@ -33,4 +33,4 @@ Aplikácia funguje v slovenčine, angličtine, ruštine, ukrajinčine, srbčine 
 
 Vety číta slovenský hlas vášho telefónu. V telefónoch s Gemini Nano sa môžete opýtať na ktorékoľvek slovo alebo vetu a otázka zostane v telefóne.
 
-Bez reklám a bez registrácie. Váš pokrok zostáva v telefóne.
+Bez reklám. Účet je nepovinný: prihláste sa cez Google, len ak chcete mať svoj pokrok na všetkých zariadeniach.

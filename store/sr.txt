@@ -33,4 +33,4 @@ Aplikacija radi na srpskom, engleskom, ruskom, ukrajinskom, vijetnamskom i slova
 
 Rečenice čita slovački glas vašeg telefona. Na telefonima sa modelom Gemini Nano možete da pitate o bilo kojoj reči ili rečenici, a pitanje ostaje na telefonu.
 
-Bez reklama i bez naloga. Vaš napredak se čuva na telefonu.
+Bez reklama. Nalog nije obavezan: prijavite se preko Google-a samo ako želite isti napredak na svim uređajima.

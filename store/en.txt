@@ -33,4 +33,4 @@ You can use the app in English, Russian, Ukrainian, Serbian, Vietnamese or Slova
 
 Phrases are read by your phone's Slovak voice. On phones with Gemini Nano you can also ask about any word or phrase, and the question stays on the phone.
 
-No ads and no account. Your progress is kept on your phone.
+No ads. An account is optional: sign in with Google only if you want the same progress on all your devices.
