@@ -3,7 +3,7 @@ Slovak grammar, cases and whole sentences for levels A1 to B2
 You know the words, but the endings still go wrong? Skladačka teaches Slovak through whole sentences and shows why each form is right.
 
 LEARN THE RULES
-• 53 grammar topics from A1 to B2, each with typical mistakes
+• 54 grammar topics from A1 to B2, each with typical mistakes
 • All the cases with their questions and examples
 • Verbs and prepositions together with the case they need
 • Tables of endings you can search
@@ -29,7 +29,7 @@ EVERY DAY
 
 The lessons cover everyday life in Slovakia: work, housing, offices, health, shopping and travel.
 
-You can use the app in English, Russian, Ukrainian, Serbian, Vietnamese or Slovak. Rules are compared with Russian, Ukrainian or Serbian, and for English and Vietnamese speakers the idea of a case is explained from the beginning.
+You can use the app in English, Russian, Ukrainian, Serbian, Vietnamese or Slovak. If your language has no cases, the app explains from the beginning what a case is.
 
 Phrases are read by your phone's Slovak voice. On phones with Gemini Nano you can also ask about any word or phrase, and the question stays on the phone.
 
